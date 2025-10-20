@@ -1,2 +1,3 @@
-# tuyendinh
-My personal repository
+### Hi there !!!
+## About me
+I like code
